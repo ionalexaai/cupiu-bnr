@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "cupiu-bnr"
-version = "0.1.0"
+version = "0.1.1"
 description = "Official BNR (National Bank of Romania) exchange rates — zero dependencies. Live rates & history at cupiu.ro."
 readme = "README.md"
 requires-python = ">=3.8"
