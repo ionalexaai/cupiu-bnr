@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cupiu-bnr"
+version = "0.1.0"
+description = "Official BNR (National Bank of Romania) exchange rates — zero dependencies. Live rates & history at cupiu.ro."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "cupiu.ro" }]
+keywords = [
+    "bnr", "curs valutar", "curs bnr", "exchange rates", "romania",
+    "ron", "eur", "currency", "forex", "cupiu",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial",
+    "Natural Language :: Romanian",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://cupiu.ro"
+"Live rates" = "https://cupiu.ro"
+Source = "https://github.com/ionalexaai/cupiu-bnr"
+"BNR data source" = "https://www.bnr.ro"
+
+[project.scripts]
+cupiu-bnr = "cupiu_bnr.cli:main"
+cursbnr = "cupiu_bnr.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cupiu_bnr"]
